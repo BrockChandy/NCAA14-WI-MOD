@@ -1,0 +1,138 @@
+[1203/145306.726:WARNING:spdy_session.cc(3391)] Received HEADERS for invalid stream 1
+[1203/145306.731:WARNING:spdy_session.cc(3391)] Received HEADERS for invalid stream 1
+[1203/145306.753:WARNING:spdy_session.cc(3391)] Received HEADERS for invalid stream 3
+[1208/151414.260:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[1208/151415.137:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[1208/151415.137:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[1208/151415.138:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[1208/151415.138:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[1208/151415.138:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[1208/151415.139:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[1208/151415.139:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[1208/151415.139:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[1208/151415.139:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[1208/151415.190:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.191:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.218:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.219:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.220:WARNING:spdy_session.cc(3391)] Received HEADERS for invalid stream 1
+[1208/151415.220:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.220:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.221:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.225:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.225:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/151415.226:ERROR:mojo_audio_output_ipc.cc(187)] MojoAudioOutputIPC failed to acquire factory
+[1208/190036.778:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[1208/190037.476:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[1208/190037.476:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[1208/190037.476:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[1208/190037.476:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[1208/190037.476:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[1208/190037.476:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[1208/190037.476:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[1208/190037.477:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[1208/190037.477:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[1208/190037.577:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1208/190037.584:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1208/190037.589:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1208/190037.589:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1208/190037.592:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1208/190037.641:WARNING:stun_port.cc(450)] Port[a371a7b0:0:1:0:local:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error 0
+[1216/073710.074:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[1216/073710.936:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[1216/073710.936:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[1216/073710.936:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[1216/073710.936:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[1216/073710.936:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[1216/073710.936:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[1216/073710.937:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[1216/073710.937:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[1216/073710.937:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[1216/073711.115:WARNING:stun_port.cc(450)] Port[5577e2c0:0:1:0:local:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error 0
+[1216/073711.116:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1216/073711.129:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1216/073711.130:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1216/073711.130:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1216/073711.131:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/175358.099:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[1217/175439.943:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[1217/175442.793:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[1217/175442.793:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[1217/175442.793:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[1217/175442.793:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[1217/175442.793:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[1217/175442.794:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[1217/175442.794:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[1217/175442.794:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[1217/175442.794:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[1217/175443.037:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/175443.040:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/175443.043:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/175443.043:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/175443.045:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/175443.184:WARNING:stun_port.cc(450)] Port[5bf7aec0:0:1:0:local:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error 0
+[1217/180750.995:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[1217/180751.694:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[1217/180751.695:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[1217/180751.695:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[1217/180751.695:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[1217/180751.695:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[1217/180751.695:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[1217/180751.695:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[1217/180751.696:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[1217/180751.696:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[1217/180751.800:WARNING:stun_port.cc(450)] Port[39663eb0:0:1:0:local:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error 0
+[1217/180751.974:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/180751.975:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/180751.977:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/180751.977:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/180751.979:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[1217/185619.252:WARNING:spdy_session.cc(3391)] Received HEADERS for invalid stream 1
+[0105/140037.449:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[0105/140037.930:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[0105/140037.931:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[0105/140037.968:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/140037.970:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/140037.971:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/140037.972:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/140037.974:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/140038.015:WARNING:stun_port.cc(450)] Port[8b022240:0:1:0:local:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error 0
+[0105/143815.168:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[0105/143815.633:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/143815.633:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/143815.635:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/143815.635:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/143815.636:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[0105/143815.637:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[0105/143815.706:WARNING:stun_port.cc(450)] Port[9ca79b20:0:1:0:local:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error 0
+[0108/234247.989:INFO:CONSOLE(2)] "walletOptionsCount 2", source: https://commerce.adobe.com/payments/_nuxt/pages/in-app/billing.11547737718a52570139.js (2)
+[0108/234248.527:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[0108/234248.527:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[0108/234248.527:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[0108/234248.527:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[0108/234248.527:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[0108/234248.528:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[0108/234248.528:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[0108/234248.528:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[0108/234248.528:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 109 to 118
+[0108/234248.629:WARNING:stun_port.cc(450)] Port[d66bc650:0:1:0:local:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error 0
+[0108/234248.670:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0108/234248.673:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0108/234248.675:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0108/234248.675:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
+[0108/234248.677:INFO:CONSOLE(1)] "The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu", source: https://core-ml-fraud-detection-stage-public.azureedge.net/js/app.7b3adf59.js (1)
